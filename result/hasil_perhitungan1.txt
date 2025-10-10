@@ -1,0 +1,16 @@
+Metode Perhitungan: Interpolasi - Metode Polinomial
+Metode Input: GUI Input
+==================================================
+
+Titik Sampel:
+1.000	1.000
+2.000	4.000
+3.000	9.000
+5.000	25.000
+
+Domain Interpolasi= [1.0, 5.0]
+
+Persamaan Polinomial:
+y(x) = x^2
+
+Prediksi untuk X = 4.0: Y = 16.000
